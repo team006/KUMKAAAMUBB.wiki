@@ -1,4 +1,4 @@
-## User Service
+## User
 
 **prefix :** ``` /users ```
 
