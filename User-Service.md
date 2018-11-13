@@ -16,4 +16,4 @@
 | Method |   POST   |
 | Route  |    /login    |
 | Input  |    Body : ``` { id : Long, password : String } ```    |
-| Output |    ``` Boolean ```    |
+| Output |    ```Boolean ```    |
