@@ -1,1 +1,1 @@
-![](C:\Users\vorac\OneDrive\Desktop\Masterpiece)
+<a href="https://uppic.cc/v/Bbu" title="" ><img src="https://uppic.cc/d/Bbu" alt="" /></a>
