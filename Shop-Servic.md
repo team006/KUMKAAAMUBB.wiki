@@ -1,4 +1,4 @@
-## Shop Service
+## Shop 
 
 **prefix :** ``` /shops ```
 
