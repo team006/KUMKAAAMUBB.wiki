@@ -7,7 +7,7 @@
 | Method |   GET   |
 | Route  |    /    |
 | Input  |    -    |
-| Output |``` [{ userID : Long, shopID : Long, shopName : String, shopDescription : String, created_at : String, updated_at : String }] ```|
+| Output |``` [{ userID : Long, shopID : Long, shopName : String, shopDescription : String, shopRating : Double, shopReview : String,  created_at : String, updated_at : String }] ```|
 
 **prefix :** ``` /user ```
 
