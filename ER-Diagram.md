@@ -1,1 +1,1 @@
-<a href="https://uppic.cc/v/Bbu" title="" ><img src="https://uppic.cc/d/Bbu" alt="" /></a>
+<a href="https://uppic.cc/v/BSY" title="" ><img src="https://uppic.cc/d/BSY" alt="" /></a>
