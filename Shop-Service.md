@@ -1,13 +1,13 @@
 ## Shop Service
 
-**prefix :** ``` /users ```
+**prefix :** ``` /shops ```
 
 | Label  |  Value  |
 |--------|---------|
 | Method |   GET   |
 | Route  |    /    |
 | Input  |    -    |
-| Output |``` [{ userID : Long, username : String, password : String, name : String, surname : String, email : String, telno : Long, created_at : String, updated_at : String }] ```|
+| Output |``` [{ userID : Long, shopID : Long, shopName : String, shopDescription : String, created_at : String, updated_at : String }] ```|
 
 **prefix :** ``` /user ```
 
