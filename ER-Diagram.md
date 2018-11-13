@@ -1,0 +1,1 @@
+![](C:\Users\vorac\OneDrive\Desktop\Masterpiece)
