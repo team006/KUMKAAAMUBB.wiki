@@ -1,1 +1,1 @@
-[img]https://uppic.cc/d/Bbu[/img]
+https://uppic.cc/d/Bbu
