@@ -24,8 +24,8 @@
 | Label  |  Value  |
 |--------|---------|
 | Method |   POST   |
-| Route  |    /  |
-| Input  |    Body : ``` { productName : String } ```  |
+| Route  |    /product  |
+| Input  |    Body : ``` {  } ```  |
 | Output |``` [{ userID : Long, shopID : Long, shopName : String, shopDescription : String, shopRating : Double, shopReview : String,  created_at : String, updated_at : String }] ```|
 
 **prefix :** ``` /shop ```
