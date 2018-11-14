@@ -7,7 +7,7 @@
 | Method |   GET   |
 | Route  |    /   |
 | Input  |    -    |
-| Output |``` [{ productName : String, productBrand : String, productPrice : Int, productImage : Blob}] ```|
+| Output |``` [{ productName : String, productBrand : String, productPrice : Int, productImage : Blob, shopName : String}] ```|
 
 **prefix :** ``` /product ```
 
@@ -16,7 +16,7 @@
 | Method |   POST   |
 | Route  |    /   |
 | Input  |   Body : ``` { productName : String } ```   |
-| Output |``` [{ productName : String, productBrand : String, productPrice : Int, productImage : Blob }] ```|
+| Output |``` [{ productName : String, productBrand : String, productPrice : Int, productImage : Blob, shopName : String}] ```|
 
 
 **prefix :** ``` /order ```
