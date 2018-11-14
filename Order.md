@@ -26,7 +26,7 @@
 | Method |   POST   |
 | Route  |    /product  |
 | Input  |    Body : ``` { productID : Long } ```  |
-| Output |``` [{ productName : String, productBrand : String, productSize : String, productColor : String, orderAmount : Int, productPrice : Double, orderAmount : Double }] ```|
+| Output |``` [{ productName : String, productBrand : String, productSize : String, productColor : String, orderAmount : Int, productPrice : Double, orderPrice : Double }] ```|
 
 **prefix :** ``` /deleteOrder ```
 
